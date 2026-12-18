@@ -1,55 +1,55 @@
 {
   "initialized": true,
-  "last_change_utc": "2026-10-10T16:21:43+00:00",
-  "latest_version": "5.8",
+  "last_change_utc": "2026-12-18T16:54:08+00:00",
+  "latest_version": "5.9",
   "schema": 1,
   "sources": {
     "cpp_api": {
       "etag": null,
       "last_modified": null,
-      "normalized_bytes": 50166,
-      "sha256": "a32435fef175b151d9ec1e10d910652ab3574b21f794f298ec26e29599a7a19d",
+      "normalized_bytes": 52827,
+      "sha256": "cbe505e5512ba3ecec42731e892be193b81e9176743aa41f74d98a0a6de07891",
       "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/API",
       "versions": [
-        "5.8"
+        "5.9"
       ]
     },
     "python_api": {
       "etag": null,
-      "last_modified": "Mon, 15 Jun 2026 19:21:20 GMT",
-      "normalized_bytes": 385416,
-      "sha256": "fd919eb80f8fa456b760938a7ef08eae892fc3073b6a2e14bff75448dc20a99a",
+      "last_modified": "Wed, 29 Jul 2026 17:53:12 GMT",
+      "normalized_bytes": 657159,
+      "sha256": "c06e72378a4ccb8a0dee53cefd69c3798a9d0374fab74027429fd556974b676e",
       "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/",
       "versions": []
     },
     "python_scripting": {
       "etag": null,
       "last_modified": null,
-      "normalized_bytes": 28816,
-      "sha256": "660c36dcacd20aae64f3d31ca33ed822fd43f1c91a8076b2e46c2543c1e4e618",
+      "normalized_bytes": 33308,
+      "sha256": "550152e4bf9133bd36e798e7a64b527dc1696457072e831878df98a2f5b749fd",
       "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scripting-the-unreal-editor-using-python",
       "versions": [
-        "5.8"
+        "5.9"
       ]
     },
     "release_notes": {
       "etag": null,
       "last_modified": null,
-      "normalized_bytes": 719925,
-      "sha256": "01804c7727555f88d2d8ce1ac6fdda004cc0fe6c872d9dfe8d73fe29771b4292",
-      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-8-release-notes",
+      "normalized_bytes": 182226,
+      "sha256": "3910390baa6a41d288f458e5934bc288468297f11efa344ac9fd110cd752bee0",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-release-notes",
       "versions": [
-        "5.8"
+        "5.9"
       ]
     },
     "whats_new": {
       "etag": null,
       "last_modified": null,
       "normalized_bytes": 855,
-      "sha256": "d45d7c39ab0b51242e9a6ad7d87702fd99c112da5759670795b46fdd9fabf83f",
+      "sha256": "93d3476115cec330f65c71b535e8a57217d57927b74f5ead2ac1179de71cc464",
       "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/whats-new",
       "versions": [
-        "5.8"
+        "5.9"
       ]
     }
   }
