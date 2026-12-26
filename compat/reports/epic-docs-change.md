@@ -1,14 +1,18 @@
 # Epic documentation change report
 
-- Checked: 2026-10-10T16:21:43+00:00
+- Checked: 2026-12-26T16:57:21+00:00
 - Previous Unreal docs version: 5.8
-- Latest observed Unreal docs version: 5.8
-- Engine-version change: no
+- Latest observed Unreal docs version: 5.9
+- Engine-version change: yes
 - Initial watcher baseline: no
 
 ## Changed sources
 
-- **release_notes** — https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-8-release-notes
+- **cpp_api** — https://dev.epicgames.com/documentation/en-us/unreal-engine/API
+- **python_api** — https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/
+- **python_scripting** — https://dev.epicgames.com/documentation/en-us/unreal-engine/scripting-the-unreal-editor-using-python
+- **release_notes** — https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-release-notes
+- **whats_new** — https://dev.epicgames.com/documentation/en-us/unreal-engine/whats-new
 
 ## Update policy
 
